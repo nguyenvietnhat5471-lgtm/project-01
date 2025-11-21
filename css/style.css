@@ -1,0 +1,101 @@
+html {
+  font-size: 62.5%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-text-color: #171100;
+  --background-color: #fffcf4;
+  --white--color: #fff;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  /* 1.6rem = 16px */
+  font-size: 1.6rem;
+  font-family: poppins, sans-serif;
+}
+
+/* header section */
+.header {
+  background-color: #fffcf4;
+  padding-top: 36px;
+  padding-bottom: 36px;
+}
+
+.header .main-content {
+  max-width: calc(100% - 24px);
+  width: 1170px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header .body {
+  display: flex;
+  align-items: center;
+}
+
+.header nav {
+  display: flex;
+  margin-left: auto;
+}
+
+.header nav a {
+  display: block;
+  font-size: 1.6rem;
+  line-height: 28px;
+  margin-left: 21px;
+  margin-right: 21px;
+  color: #5f5b53;
+}
+
+.header nav a:hover {
+  color: #171100;
+  text-shadow: 1px 0 0 currentColor;
+}
+
+.header nav a.active::after {
+  content: "";
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+  -webkit-border-radius: 1px;
+  -moz-border-radius: 1px;
+  -ms-border-radius: 1px;
+  -o-border-radius: 1px;
+  display: block;
+  background-color: #171100;
+  position: absolute;
+  top: 23px;
+  left: 0;
+}
+
+.header nav a.active {
+  color: #171100;
+  font-weight: 600;
+  position: relative;
+}
+
+.header .body .btn {
+  margin-left: 49px;
+  width: 144px;
+  line-height: 50px;
+  color: #fff;
+  background-color: #171100;
+  border-radius: 24.5px;
+  -webkit-border-radius: 24.5px;
+  -moz-border-radius: 24.5px;
+  -ms-border-radius: 24.5px;
+  -o-border-radius: 24.5px;
+  text-align: center;
+}
